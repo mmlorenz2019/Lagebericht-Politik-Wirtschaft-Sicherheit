@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "timezone": "Europe/Berlin",
+  "budgetEur": 5.0,
+  "estimatedCostUsd": 0.0,
+  "estimatedCostEur": 0.0,
+  "budgetPercent": 0.0,
+  "unmeasuredCalls": 1,
+  "collectionStartedAt": "2026-08-03T00:00:00+02:00",
+  "priceVersion": "anthropic-2026-08-03",
+  "rate": {
+    "usdToEur": 0.878,
+    "effectiveDate": "2026-07-27"
+  },
+  "events": [
+    {
+      "eventId": "91746b83dd649596ed5744c6ee8efcebfc57f037bee106bfaf5d9aaa871a6fb8",
+      "occurredAt": "2026-11-30T23:45:15.702267+00:00",
+      "reportType": "daily",
+      "reportId": "2026-12-01",
+      "model": "claude-haiku-4-5-20251001",
+      "outcome": "transport_error",
+      "measured": false,
+      "usage": null,
+      "estimatedCostUsd": null,
+      "estimatedCostEur": null
+    }
+  ]
+}
