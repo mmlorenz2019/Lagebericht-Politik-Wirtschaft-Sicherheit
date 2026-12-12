@@ -6,7 +6,7 @@
   "estimatedCostUsd": 0.0,
   "estimatedCostEur": 0.0,
   "budgetPercent": 0.0,
-  "unmeasuredCalls": 40,
+  "unmeasuredCalls": 41,
   "collectionStartedAt": "2026-08-03T00:00:00+02:00",
   "priceVersion": "anthropic-2026-08-03",
   "rate": {
@@ -485,6 +485,18 @@
     {
       "eventId": "e59c95ed2ee5a238f06749089b50cbc52e41e54dc3a57b8fdf6c51364d166150",
       "occurredAt": "2026-12-12T01:50:34.285516+00:00",
+      "reportType": "daily",
+      "reportId": "2026-12-12",
+      "model": "claude-haiku-4-5-20251001",
+      "outcome": "transport_error",
+      "measured": false,
+      "usage": null,
+      "estimatedCostUsd": null,
+      "estimatedCostEur": null
+    },
+    {
+      "eventId": "5f582bb95e0f4d64963b0372bc98d3965a86922eefbdb430f3fff2699d4b59c9",
+      "occurredAt": "2026-12-12T03:47:38.130002+00:00",
       "reportType": "daily",
       "reportId": "2026-12-12",
       "model": "claude-haiku-4-5-20251001",
